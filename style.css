@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #141e30,
+            #243b55
+        );
+
+    padding: 20px;
+
+}
+
+
+/* ==============================
+   STOPWATCH CARD
+============================== */
+
+.stopwatch {
+
+    width: 100%;
+
+    max-width: 520px;
+
+    padding: 50px 40px;
+
+    text-align: center;
+
+    background:
+        rgba(255, 255, 255, 0.97);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 25px 60px
+        rgba(0, 0, 0, 0.35);
+
+}
+
+
+/* ==============================
+   ICON
+============================== */
+
+.icon {
+
+    font-size: 55px;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* ==============================
+   TITLE
+============================== */
+
+h1 {
+
+    font-size: 36px;
+
+    color: #222;
+
+    margin-bottom: 8px;
+
+}
+
+
+.subtitle {
+
+    color: #777;
+
+    font-size: 15px;
+
+    margin-bottom: 35px;
+
+}
+
+
+/* ==============================
+   DISPLAY
+============================== */
+
+.display {
+
+    font-size: 58px;
+
+    font-weight: 700;
+
+    letter-spacing: 5px;
+
+    color: #243b55;
+
+    background:
+        #f2f5f9;
+
+    border-radius: 15px;
+
+    padding: 25px 10px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ==============================
+   STATUS
+============================== */
+
+.status {
+
+    font-size: 14px;
+
+    color: #777;
+
+    margin-bottom: 30px;
+
+    min-height: 20px;
+
+}
+
+
+/* ==============================
+   BUTTON CONTAINER
+============================== */
+
+.buttons {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 12px;
+
+}
+
+
+/* ==============================
+   ALL BUTTONS
+============================== */
+
+button {
+
+    border: none;
+
+    padding: 15px 12px;
+
+    border-radius: 10px;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s,
+        opacity 0.2s;
+
+}
+
+
+button:hover {
+
+    transform: translateY(-2px);
+
+}
+
+
+button:active {
+
+    transform: translateY(0);
+
+}
+
+
+/* ==============================
+   START - GREEN
+============================== */
+
+.start-btn {
+
+    background:
+        linear-gradient(
+            135deg,
+            #00b09b,
+            #96c93d
+        );
+
+    box-shadow:
+        0 6px 15px
+        rgba(0, 176, 155, 0.3);
+
+}
+
+
+/* ==============================
+   PAUSE - ORANGE
+============================== */
+
+.pause-btn {
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff8008,
+            #ffc837
+        );
+
+    box-shadow:
+        0 6px 15px
+        rgba(255, 128, 8, 0.3);
+
+}
+
+
+/* ==============================
+   STOP - RED
+============================== */
+
+.stop-btn {
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff416c,
+            #ff4b2b
+        );
+
+    box-shadow:
+        0 6px 15px
+        rgba(255, 65, 108, 0.3);
+
+}
+
+
+/* ==============================
+   RESET - BLUE
+============================== */
+
+.reset-btn {
+
+    background:
+        linear-gradient(
+            135deg,
+            #396afc,
+            #2948ff
+        );
+
+    box-shadow:
+        0 6px 15px
+        rgba(57, 106, 252, 0.3);
+
+}
+
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 500px) {
+
+    .stopwatch {
+
+        padding: 40px 20px;
+
+    }
+
+
+    h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .display {
+
+        font-size: 40px;
+
+        letter-spacing: 3px;
+
+    }
+
+
+    .buttons {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
